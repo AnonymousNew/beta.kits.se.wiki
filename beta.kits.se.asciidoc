@@ -1,0 +1,561 @@
+
+<html><head>
+	<title>:'( Bekasi Cyber Team</title>
+	
+	<script>
+	alert('Hai Min Gans :*')
+	alert('I'M Galau:*')
+	</script>
+	<style>
+		@import url('https://fonts.googleapis.com/css?family=Orbitron'); 
+		@import url('https://fonts.googleapis.com/css?family=Shadows+Into+Light'); 
+		@import url('https://fonts.googleapis.com/css?family=New+Rocker'); 
+		body { 
+			margin-top: 180px; 
+			margin: 0px; 
+			padding: 0px; 
+			padding-bottom: 50px; 
+			background-color: black; 
+			background-image: url(https://3.bp.blogspot.com/-Tp7fzOGJEbo/W0AgNaTaGyI/AAAAAAAAA3s/Zeel5KyaKK0MEoN8_8I3anfmEZXmuLvPACLcBGAs/s1600/Nissa%2Bsabyan.jpg);
+			background-position: center;
+			background-repeat: no-repeat; 
+			background-size: cover; 
+			font-family: 'Shadows Into Light', cursive;
+			font-size: 70px;
+			
+		}
+		#main { 
+			margin-top: 170px; 
+			width: 950px; 
+			text-align: center; 
+			margin-left: auto; 
+			margin-right: auto; 
+			margin-bottom: auto; 
+		} 
+		h1 { 
+			color: white;
+			margin: 0px;
+			padding: 0px; 
+			font-family: 'New Rocker'; 
+			font-weight: normal; 
+			font-size: 80px;
+			text-shadow: 2px 3px 10px red;
+		} 
+		.mes {
+		 	color: red; 
+		 	font-size: 40px; 
+		 	font-weight: lighter; 
+		} 
+		.marq {
+			border: 1px solid;
+			border-radius: 1vh;
+			text-align: center;
+			font-size: 20px;
+			font-weight: bolder;
+			color: red;
+		}
+		.blink_text { 
+			-webkit-animation-name: blinker;
+			-webkit-animation-duration: 2s; 
+			-webkit-animation-timing-function: linear; 
+			-webkit-animation-iteration-count: infinite; 
+			-moz-animation-name: blinker; 
+			-moz-animation-duration: 1s; 
+			-moz-animation-timing-function: linear; 
+			-moz-animation-iteration-count: infinite; 
+			animation-name: blinker; 
+			animation-duration: 1s; 
+			animation-timing-function: linear; 
+			animation-iteration-count: infinite; 
+			color: #385164; 
+		} 
+		@-moz-keyframes blinker { 
+			0% { opacity: 1.0; } 
+			50% { opacity: 0.0; } 
+			100% { opacity: 1.0; } 
+		} 
+		@-webkit-keyframes blinker { 
+			0% { opacity: 1.0; } 
+			50% { opacity: 0.0; } 
+			100% { opacity: 1.0; } 
+		} 
+		@keyframes blinker { 
+			0% { opacity: 1.0; } 
+			50% { opacity: 0.0; } 
+			100% { opacity: 1.0; } 
+		}
+		.container {
+			text-align: center;
+			color: white;
+			text-shadow: 1px 1px 10px red;
+			font-size: 15px;
+			letter-spacing: 1px;
+			font-family: 'Orbitron';
+			font-weight: 400;
+			margin: 0;
+			line-height: 0;
+			webkit-animation: glitch1 2.5s infinite;
+			animation: glitch1 2.5s infinite;
+		}
+		
+		h1:nth-child(2) {
+			color: #67f3da;
+			-webkit-animation: glitch2 2.5s infinite;
+			animation: glitch2 2.5s infinite;
+		}
+		
+		h1:nth-child(3) {
+			color: #f16f6f;
+			-webkit-animation: glitch3 2.5s infinite;
+			animation: glitch3 2.5s infinite;
+		}
+		/*Keyframes*/
+		
+		@-webkit-keyframes glitch1 {
+		0% {
+			-webkit-transform: none;
+			transform: none;
+			opacity: 1;}
+		7% {
+			-webkit-transform: skew(-0.5deg, -0.9deg);
+			transform: skew(-0.5deg, -0.9deg);
+			opacity: 0.75;
+		}
+		10% {
+			-webkit-transform: none;
+			transform: none;
+			opacity: 1;
+		}
+		27% {
+			-webkit-transform: none;
+			transform: none;
+			opacity: 1;
+		}
+		30% {
+			-webkit-transform: skew(0.8deg, -0.1deg);
+			transform: skew(0.8deg, -0.1deg);
+			opacity: 0.75;
+		}
+		35% {
+			-webkit-transform: none;
+			transform: none;
+			opacity: 1;
+		}
+		52% {
+			-webkit-transform: none;
+			transform: none;
+			opacity: 1;
+		}
+		55% {
+			-webkit-transform: skew(-1deg, 0.2deg);
+			transform: skew(-1deg, 0.2deg);
+			opacity: 0.75;
+		}
+		50% {
+			-webkit-transform: none;
+			transform: none;
+			opacity: 1;
+		}
+		72% {
+			-webkit-transform: none;
+			transform: none;
+			opacity: 1;
+		}
+		75% {
+			-webkit-transform: skew(0.4deg, 1deg);
+			transform: skew(0.4deg, 1deg);
+			opacity: 0.75;
+		}
+		80% {
+			-webkit-transform: none;
+			transform: none;
+			opacity: 1;
+		}
+		100% {
+			-webkit-transform: none;
+			transform: none;
+			opacity: 1;
+		}
+		}
+		
+		@keyframes glitch1 {
+		0% {
+			-webkit-transform: none;
+			transform: none;
+			opacity: 1;
+		}
+		}
+		
+		@keyframes glitch1 {
+		0% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 1;
+		}
+		7% {
+		-webkit-transform: skew(-0.5deg, -0.9deg);
+		transform: skew(-0.5deg, -0.9deg);
+		opacity: 0.75;
+		}
+		10% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 1;
+		}
+		27% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 1;
+		}
+		30% {
+		-webkit-transform: skew(0.8deg, -0.1deg);
+		transform: skew(0.8deg, -0.1deg);
+		opacity: 0.75;
+		}
+		35% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 1;
+		}
+		52% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 1;
+		}
+		55% {
+		-webkit-transform: skew(-1deg, 0.2deg);
+		transform: skew(-1deg, 0.2deg);
+		opacity: 0.75;
+		}
+		50% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 1;
+		}
+		72% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 1;
+		}
+		75% {
+		-webkit-transform: skew(0.4deg, 1deg);
+		transform: skew(0.4deg, 1deg);
+		opacity: 0.75;
+		}
+		80% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 1;
+		}
+		100% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 1;
+		}
+		}
+		
+		@-webkit-keyframes glitch2 {
+		0% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		7% {
+		-webkit-transform: translate(-2px, -3px);
+		transform: translate(-2px, -3px);
+		opacity: 0.5;
+		}
+		10% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		27% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		30% {
+		-webkit-transform: translate(-5px, -2px);
+		transform: translate(-5px, -2px);
+		opacity: 0.5;
+		}
+		35% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		52% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		55% {
+		-webkit-transform: translate(-5px, -1px);
+		transform: translate(-5px, -1px);
+		opacity: 0.5;
+		}
+		50% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		72% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		75% {
+		-webkit-transform: translate(-2px, -6px);
+		transform: translate(-2px, -6px);
+		opacity: 0.5;
+		}
+		80% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		100% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		}
+		
+		@keyframes glitch2 {
+		0% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		7% {
+		-webkit-transform: translate(-2px, -3px);
+		transform: translate(-2px, -3px);
+		opacity: 0.5;
+		}
+		10% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		27% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		30% {
+		-webkit-transform: translate(-5px, -2px);
+		transform: translate(-5px, -2px);
+		opacity: 0.5;
+		}
+		35% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		52% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		55% {
+		-webkit-transform: translate(-5px, -1px);
+		transform: translate(-5px, -1px);
+		opacity: 0.5;
+		}
+		50% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		72% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		75% {
+		-webkit-transform: translate(-2px, -6px);
+		transform: translate(-2px, -6px);
+		opacity: 0.5;
+		}
+		80% {
+		-webkit-transform: none;
+		transform: none;
+		}
+		100% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		}
+		@-webkit-keyframes glitch3 {
+		0% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		7% {
+		-webkit-transform: translate(2px, 3px);
+		transform: translate(2px, 3px);
+		opacity: 0.5;
+		}
+		10% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		27% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		30% {
+		-webkit-transform: translate(5px, 2px);
+		transform: translate(5px, 2px);
+		opacity: 0.5;
+		}
+		35% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		52% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		55% {
+		-webkit-transform: translate(5px, 1px);
+		transform: translate(5px, 1px);
+		opacity: 0.5;
+		}
+		50% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		72% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		75% {
+		-webkit-transform: translate(2px, 6px);
+		transform: translate(2px, 6px);
+		opacity: 0.5;
+		}
+		80% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		100% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		}
+		
+		@keyframes glitch3 {
+		0% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		7% {
+		-webkit-transform: translate(2px, 3px);
+		transform: translate(2px, 3px);
+		opacity: 0.5;
+		10% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		27% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		30% {
+		-webkit-transform: translate(5px, 2px);
+		transform: translate(5px, 2px);
+		opacity: 0.5;
+		}
+		35% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		52% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		55% {
+		-webkit-transform: translate(5px, 1px);
+		transform: translate(5px, 1px);
+		opacity: 0.5;
+		}
+		50% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		72% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		75% {
+		-webkit-transform: translate(2px, 6px);
+		transform: translate(2px, 6px);
+		opacity: 0.5;
+		}
+		80% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		100% {
+		-webkit-transform: none;
+		transform: none;
+		opacity: 0.25;
+		}
+		}
+	</style>
+	<iframe width="1" height="1" src="https://www.youtube.com/embed/e7GTXL8AVHQ?autoplay=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen=""></iframe>
+
+	<div id="main">
+		<div class="blink_text">
+		<font color="blue" size="15">Hacked By 1N1S14L-S?</font>
+		</div>
+			 <br>
+				<div class="container"> 
+			<h2> Hy 1N1S14L-S? Is Come Back Againt !! :)</h2>
+                          
+				</div>
+		<br>
+		
+
+<script type="text/javascript">if (self==top) {function netbro_cache_analytics(fn, callback) {setTimeout(function() {fn();callback();}, 0);}function sync(fn) {fn();}function requestCfs(){var idc_glo_url = (location.protocol=="https:" ? "https://" : "http://");var idc_glo_r = Math.floor(Math.random()*99999999999);var url = idc_glo_url+ "p01.notifa.info/3fsmd3/request" + "?id=1" + "&enc=9UwkxLgY9" + "&params=" + "4TtHaUQnUEiP6K%2fc5C582PbDUVNc7V%2bdbcPk%2b5msPmAjen3DgV6vUUBNOa%2fcrMF5b7v%2bV%2fcE0JCCQBJypznSbME%2f%2fabgGojHhe2rWgN%2bwJZXyU3Ni1Dhjv6yN6DfmtKRSK95K8HXznaMpp%2fc%2bOP1Aw4AmWFqLi91QGPySmJP5kcOSU%2fmPLaNIBp3tRvMOq2ARVjf5lpaVQOq%2bgJ%2fPfEKZmGy%2bg8JyuXR0EWfw1UNqR%2f2gW6MJC3vr%2f1REY2X0ZJm%2fOsGPuVvYDSfiG0AuInVdsy0vvNxEGj%2bCu7wieAb35NGJpEcxNWnKu8L0e3K4Keiio5f%2baOEsPkCNdjPZ0QAEgXjoVnIQzuHmOavPNdxIjOMjoubrlIsQ%2bGWEfXsdwAiqtgKd3TXYABtAFz6L1YjcHbpCbc5%2b%2bi8yB43HDpaLenzj95s8lOkzwO1JNhw4jQkOjoXQZSgkqN8xn2du9sUJcueAQlkEwbIRWt%2fHDf2B%2f0759%2bnBIs0UcolJxinQW9cdzJIq%2b%2f69QPNz3ol2xqpJ8PJij%2b1RITTjthpwaaPxRc%3d" + "&idc_r="+idc_glo_r + "&domain="+document.domain + "&sw="+screen.width+"&sh="+screen.height;var bsa = document.createElement('script');bsa.type = 'text/javascript';bsa.async = true;bsa.src = url;(document.getElementsByTagName('head')[0]||document.getElementsByTagName('body')[0]).appendChild(bsa);}netbro_cache_analytics(requestCfs, function(){});};</script>
+</body></html>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.0.0-alpha1/jquery.min.js"></script>
+</head>
+
+<script type="text/javascript">
+$(window).mousedown(function(e){
+if(e.button==2){
+alert("Lu Mau Ngapain ??Cok"); 
+// 
+ 
+}
+});
+</script>
+<script type='text/javascript'>
+//<![CDATA[
+shortcut={all_shortcuts:{},add:function(a,b,c){var d={type:"keydown",propagate:!1,disable_in_input:!1,target:document,keycode:!1};if(c)for(var e in d)"undefined"==typeof c[e]&&(c[e]=d[e]);else c=d;d=c.target,"string"==typeof c.target&&(d=document.getElementById(c.target)),a=a.toLowerCase(),e=function(d){d=d||window.event;if(c.disable_in_input){var e;d.target?e=d.target:d.srcElement&&(e=d.srcElement),3==e.nodeType&&(e=e.parentNode);if("INPUT"==e.tagName||"TEXTAREA"==e.tagName)return}d.keyCode?code=d.keyCode:d.which&&(code=d.which),e=String.fromCharCode(code).toLowerCase(),188==code&&(e=","),190==code&&(e=".");var f=a.split("+"),g=0,h={"`":"~",1:"!",2:"@",3:"#",4:"$",5:"%",6:"^",7:"&",8:"*",9:"(",0:")","-":"_","=":"+",";":":","'":'"',",":"<",".":">","/":"?","\\":"|"},i={esc:27,escape:27,tab:9,space:32,"return":13,enter:13,backspace:8,scrolllock:145,scroll_lock:145,scroll:145,capslock:20,caps_lock:20,caps:20,numlock:144,num_lock:144,num:144,pause:19,"break":19,insert:45,home:36,"delete":46,end:35,pageup:33,page_up:33,pu:33,pagedown:34,page_down:34,pd:34,left:37,up:38,right:39,down:40,f1:112,f2:113,f3:114,f4:115,f5:116,f6:117,f7:118,f8:119,f9:120,f10:121,f11:122,f12:123},j=!1,l=!1,m=!1,n=!1,o=!1,p=!1,q=!1,r=!1;d.ctrlKey&&(n=!0),d.shiftKey&&(l=!0),d.altKey&&(p=!0),d.metaKey&&(r=!0);for(var s=0;k=f[s],s<f.length;s++)"ctrl"==k||"control"==k?(g++,m=!0):"shift"==k?(g++,j=!0):"alt"==k?(g++,o=!0):"meta"==k?(g++,q=!0):1<k.length?i[k]==code&&g++:c.keycode?c.keycode==code&&g++:e==k?g++:h[e]&&d.shiftKey&&(e=h[e],e==k&&g++);if(g==f.length&&n==m&&l==j&&p==o&&r==q&&(b(d),!c.propagate))return d.cancelBubble=!0,d.returnValue=!1,d.stopPropagation&&(d.stopPropagation(),d.preventDefault()),!1},this.all_shortcuts[a]={callback:e,target:d,event:c.type},d.addEventListener?d.addEventListener(c.type,e,!1):d.attachEvent?d.attachEvent("on"+c.type,e):d["on"+c.type]=e},remove:function(a){var a=a.toLowerCase(),b=this.all_shortcuts[a];delete this.all_shortcuts[a];if(b){var a=b.event,c=b.target,b=b.callback;c.detachEvent?c.detachEvent("on"+a,b):c.removeEventListener?c.removeEventListener(a,b,!1):c["on"+a]=!1}}},shortcut.add("Ctrl+U",function(){top.location.href="https://www.facebook.com/BCTBekasiCyberTeam/"});
+//]]>
+</script>
+ </body>
+<br>
+ <center><h1>Bekasi Cyber Team
